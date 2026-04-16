@@ -1,0 +1,119 @@
+.side {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  background-color: white;
+  border-right: 1px solid rgb(191, 186, 186);
+  display: flex;
+  flex-direction: column;
+}
+
+/* TOP SECTION */
+.side-top {
+  height: 200px;
+  width: 100%;
+  background-color: rgb(198, 42, 45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LOGO */
+.img1 {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+/* TITLE */
+.side-top-para1 {
+  font-size: 20px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  color: white;
+  margin: 0;
+}
+
+/* SUBTITLE */
+.side-top-para2 {
+  font-size: 12px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  color: white;
+  margin: 0;
+}
+
+/* MIDDLE */
+.side-middle {
+  flex: 1;
+  padding-top: 10px;
+}
+
+/* COMMON MENU STYLE */
+.side-mid1,
+.side-mid2,
+.side-mid3 {
+  margin-bottom: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* TEXT */
+.side-mid-para1,
+.side-mid-para2,
+.side-mid-para3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  color: black;
+  margin: 0;
+}
+
+/* ICON SPACING */
+.side-mid-para1 i,
+.side-mid-para2 i,
+.side-mid-para3 i {
+  margin-right: 10px;
+}
+
+/* HOVER */
+.side-mid1:hover,
+.side-mid2:hover,
+.side-mid3:hover {
+  background-color: rgb(198, 42, 45);
+  color: white;
+}
+
+.side-mid1:hover p,
+.side-mid2:hover p,
+.side-mid3:hover p {
+  color: white;
+}
+
+/* BOTTOM */
+.side-bottom {
+  padding-bottom: 20px;
+}
+
+/* LOGOUT */
+.side-bot1 {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.side-bot-para1 {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+}
+
+/* LOGOUT HOVER */
+.side-bot1:hover {
+  background-color: rgb(198, 42, 45);
+}
+
+.side-bot1:hover p {
+  color: white;
+}

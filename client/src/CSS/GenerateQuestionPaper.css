@@ -1,0 +1,154 @@
+.genPage {
+  margin-left: 270px;
+  padding: 30px;
+  background: #f6f7fb;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.genHeader {
+  margin-bottom: 20px;
+}
+
+.genHeader h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: #1e1e1e;
+}
+
+.genHeader p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* CARD */
+.genCard {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid #ececec;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.genTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: #c62828;
+  margin-bottom: 16px;
+}
+
+/* GRID */
+.genGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #333;
+}
+
+.formGroup select {
+  width: 100%;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ACTIONS */
+.genActions {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* BUTTONS */
+.btnPrimary {
+  height: 42px;
+  padding: 0 18px;
+  background: #c62828;
+  border: none;
+  color: #fff;
+  font-weight: 800;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btnOutline {
+  height: 42px;
+  padding: 0 18px;
+  background: #fff;
+  border: 2px solid #c62828;
+  color: #c62828;
+  font-weight: 800;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btnOutline:hover {
+  background: #c62828;
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .genGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .genPage {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .genGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .genActions {
+    flex-direction: column;
+  }
+}
+.paperBlock {
+  margin-top: 18px;
+}
+
+.paperHeading {
+  color: #c62828;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.paperList {
+  padding-left: 20px;
+}
+
+.paperList li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  color: #222;
+}
+
+.paperEmpty {
+  font-size: 14px;
+  color: #666;
+  font-weight: 600;
+}
+

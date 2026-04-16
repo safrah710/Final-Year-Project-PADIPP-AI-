@@ -1,0 +1,30 @@
+import express from 'express';
+import Assservice from '../Services/Assservice.js';
+import { protect, isAdmin,authenticateToken } from "../Middleware/authMiddleware.js";
+
+const Ascontroller = express.Router();
+Ascontroller.post("/register",Assservice.reg); 
+Ascontroller.post("/login",Assservice.login);
+Ascontroller.post("/questions", authenticateToken, isAdmin,Assservice.question);
+Ascontroller.get("/questions", authenticateToken,Assservice.getquestion);
+Ascontroller.put("/questions/:id", authenticateToken, isAdmin,Assservice.put);
+Ascontroller.delete('/questions/:id', authenticateToken, isAdmin,Assservice.deletequestion);
+Ascontroller.post("/student_questions/generate", authenticateToken,Assservice.gen_question);
+Ascontroller.post("/questions/generate", authenticateToken,Assservice.generate_question1);
+Ascontroller.post("/tests", authenticateToken, isAdmin,Assservice.test_post); 
+Ascontroller.get("/tests", authenticateToken,Assservice.test_get);
+Ascontroller.get("/tests/:id", authenticateToken,Assservice.test_get_id); 
+Ascontroller.post("/attempts", authenticateToken,Assservice.attempt_post);
+Ascontroller.get("/attempts", authenticateToken, Assservice.attempt_get);
+Ascontroller.get("/performance", authenticateToken, Assservice.performance);
+Ascontroller.get("/analytics/overview", authenticateToken, isAdmin,Assservice.analytics_overview);
+Ascontroller.get("/analytics/students", authenticateToken, isAdmin,Assservice.analytics_student); 
+Ascontroller.get("/topics", authenticateToken,Assservice.topic);
+Ascontroller.get("/ml/health",Assservice.check_health); 
+Ascontroller.get("/ml/adaptive-difficulty/:studentId", authenticateToken,Assservice.adaptive_difficulty);
+Ascontroller.get("/ml/batch-predict", authenticateToken, isAdmin, Assservice.Batch_predict_dashboard);
+Ascontroller.get("/ml/readiness/:studentId", authenticateToken, Assservice.Student_Readiness);
+Ascontroller.post("/practice", authenticateToken,Assservice.practise);
+Ascontroller.delete('/tests/:id', authenticateToken, Assservice.test_delete); 
+export default Ascontroller;
+

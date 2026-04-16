@@ -1,0 +1,93 @@
+
+/* MAIN CONTAINER */
+.main-dash {
+  margin-left: 250px; /* sidebar space */
+  padding: 40px;
+}
+
+/* TOP TEXT */
+.main-dash1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.main-dash-para1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: black;
+}
+
+.main-dash-para2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  color: black;
+}
+
+/* IMAGE SECTION */
+.mid-dash {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.mid-dash-img {
+  width: 500px;
+  max-width: 100%;
+}
+
+/* BOTTOM CARDS CONTAINER */
+.bot-dash {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD COMMON */
+.bot-dash1,
+.bot-dash2 {
+  width: 320px;
+  height: 140px;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  background: white;
+}
+
+/* HOVER */
+.bot-dash1:hover,
+.bot-dash2:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGE INSIDE CARD */
+.bot-dash1-img1,
+.bot-dash2-img1 {
+  width: 80px;
+}
+
+/* CONTENT */
+.bot-dash1-content,
+.bot-dash2-content {
+  margin-left: 15px;
+}
+
+/* TEXT */
+.bot-dash1-para1,
+.bot-dash2-para1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  margin: 0;
+}
+
+.bot-dash1-para2,
+.bot-dash2-para2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  margin: 5px 0 0 0;
+}
